@@ -1,0 +1,31 @@
+{
+  "name": "tekiback",
+  "version": "1.0.0",
+  "description": "Teki Teki Back Pf Legendario",
+  "main": "index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "dev": "nodemon ./src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "BLS-MCI",
+  "license": "MIT",
+  "dependencies": {
+    "@google-cloud/translate": "^8.0.1",
+    "axios": "^1.4.0",
+    "bcrypt": "^5.1.1",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-async-handler": "^1.2.0",
+    "jsonwebtoken": "^9.0.1",
+    "mercadopago": "^1.5.17",
+    "morgan": "^1.10.0",
+    "nodemailer": "^6.9.4",
+    "nodemailer-express-handlebars": "^6.1.0",
+    "pg": "^8.11.3",
+    "sequelize": "^6.32.1",
+    "stripe": "^13.2.0",
+    "uniqid": "^5.4.0"
+  }
+}
